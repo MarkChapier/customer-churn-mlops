@@ -45,10 +45,10 @@ mlflow.set_experiment("Telco_Customer_Churn_Optuna")
 
 # Meilleurs hyperparametres trouves avec Optuna
 BEST_PARAMS = {
-    "n_estimators": 227,
-    "max_depth": 18,
-    "min_samples_split": 18,
-    "min_samples_leaf": 4,
+    "n_estimators": 118,
+    "max_depth": 13,
+    "min_samples_split": 15,
+    "min_samples_leaf": 5,
     "max_features": "sqrt",
     "class_weight": "balanced"
 }

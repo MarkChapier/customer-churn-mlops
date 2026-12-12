@@ -163,7 +163,7 @@ def objective(trial):
 
 print("\nDebut de l'optimisation Optuna...")
 
-with mlflow.start_run(run_name="RandomForest_Optuna_Optimization"):
+with mlflow.start_run(run_name="study_RandomForest"):
 
     study = optuna.create_study(direction="maximize")
 
