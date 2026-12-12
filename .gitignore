@@ -28,3 +28,4 @@ mlartifacts/
 # Système
 .DS_Store
 Thumbs.db
+*.db
