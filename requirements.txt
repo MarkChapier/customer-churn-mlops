@@ -7,3 +7,4 @@ seaborn
 optuna
 mlflow
 joblib
+kagglehub
